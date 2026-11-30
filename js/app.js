@@ -4,7 +4,7 @@
  */
 
 const examManifest = [
-    'exam-2.json',
+    'exam-4.json',
 ];
 
 class IELTSExamRunner {
