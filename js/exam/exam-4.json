@@ -1,0 +1,456 @@
+{
+  "examId": "exam-4",
+  "title": "IELTS Academic Practice Test 4",
+  "listening": {
+    "enabled": false,
+    "durationMinutes": 30,
+    "reviewMinutes": 2,
+    "instructions": "",
+    "parts": []
+  },
+  "reading": {
+    "enabled": true,
+    "durationMinutes": 60,
+    "instructions": "You should spend 20 minutes on each passage. Answer all 40 questions.",
+    "passages": [
+      {
+        "passageNumber": 1,
+        "title": "Urban Green Spaces and Mental Well-being",
+        "content": "Paragraph A\nRapid urbanization across the globe has concentrated the majority of the human population in dense metropolitan environments characterized by concrete infrastructure, elevated noise levels, and limited access to natural landscapes. In response to growing public health concerns surrounding urban stress and sedentary lifestyles, city planners and epidemiologists have increasingly examined the restorative effects of urban green spaces such as parks, tree-lined boulevards, and community gardens.\n\nParagraph B\nEmpirical studies consistently indicate that proximity to green spaces correlates with lower levels of perceived stress, reduced incidence of anxiety and depression, and improved cognitive restoration. Attention Restoration Theory suggests that natural environments engage 'soft fascination'—capturing attention effortlessly without taxing directed cognitive resources—thereby allowing mentally fatigued urban residents to recover focus and emotional equilibrium.\n\nParagraph C\nHowever, the equitable distribution of green spaces remains a major challenge in many cities. Wealthier neighborhoods frequently enjoy expansive, well-maintained parks, whereas lower-income districts often suffer from park scarcity or underinvestment. Addressing these disparities requires integrating green infrastructure into municipal housing policies, repurposing vacant lots, and ensuring safety and accessibility for all demographic groups.",
+        "questions": [
+          {
+            "id": "r_q1",
+            "type": "true-false-notgiven",
+            "prompt": "1. Most people worldwide now live in densely populated urban areas.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "r_q2",
+            "type": "true-false-notgiven",
+            "prompt": "2. Attention Restoration Theory claims that natural scenery requires intense directed concentration to provide mental relief.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "r_q3",
+            "type": "true-false-notgiven",
+            "prompt": "3. Living near urban green spaces is associated with lower rates of anxiety and depression.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "r_q4",
+            "type": "true-false-notgiven",
+            "prompt": "4. Lower-income urban districts always have larger parks than wealthier neighborhoods.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "r_q5",
+            "type": "true-false-notgiven",
+            "prompt": "5. Converting unused plots of land is one strategy suggested to improve park access.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "r_q6",
+            "type": "multiple-choice",
+            "prompt": "6. According to paragraph A, what has prompted heightened interest in urban green spaces?",
+            "options": [
+              "A) Declining interest in public transportation",
+              "B) Public health concerns linked to urban stress and inactivity",
+              "C) A decrease in city construction projects",
+              "D) Rising agricultural output inside city limits"
+            ]
+          },
+          {
+            "id": "r_q7",
+            "type": "multiple-choice",
+            "prompt": "7. What does the phrase 'soft fascination' describe in Attention Restoration Theory?",
+            "options": [
+              "A) Exhausting mental effort required by complex tasks",
+              "B) Effortless engagement that lets directed attention recover",
+              "C) Distraction caused by heavy urban traffic noise",
+              "D) Memorization techniques used in cognitive tests"
+            ]
+          },
+          {
+            "id": "r_q8",
+            "type": "multiple-choice",
+            "prompt": "8. Which issue is highlighted in paragraph C regarding green space provision?",
+            "options": [
+              "A) Overuse of parks during winter months",
+              "B) Unequal availability across socioeconomic neighborhoods",
+              "C) High maintenance costs of rural forests",
+              "D) Lack of interest from municipal planners"
+            ]
+          },
+          {
+            "id": "r_q9",
+            "type": "multiple-choice",
+            "prompt": "9. What is recommended alongside physical park creation to ensure genuine benefit for residents?",
+            "options": [
+              "A) Charging higher entry fees for maintenance",
+              "B) Ensuring safety and accessibility across demographics",
+              "C) Restricting park access to local homeowners",
+              "D) Replacing trees with paved walkways"
+            ]
+          },
+          {
+            "id": "r_q10",
+            "type": "multiple-choice",
+            "prompt": "10. Which group is explicitly mentioned in paragraph A as investigating the effects of green spaces?",
+            "options": [
+              "A) Astronomers",
+              "B) Epidemiologists",
+              "C) Maritime engineers",
+              "D) Textile designers"
+            ]
+          },
+          {
+            "id": "r_q11",
+            "type": "short-answer",
+            "prompt": "11. What type of urban spaces are mentioned as examples alongside parks and tree-lined boulevards?"
+          },
+          {
+            "id": "r_q12",
+            "type": "short-answer",
+            "prompt": "12. Which two emotional conditions are listed as having reduced incidence near green spaces?"
+          },
+          {
+            "id": "r_q13",
+            "type": "short-answer",
+            "prompt": "13. Into what kind of policies should green infrastructure be integrated according to paragraph C?"
+          }
+        ]
+      },
+      {
+        "passageNumber": 2,
+        "title": "Desalination Technologies and Global Water Security",
+        "content": "Paragraph A\nFreshwater scarcity affects billions of people worldwide due to climate variability, over-extraction of aquifers, and expanding agricultural and industrial demand. In arid coastal regions where conventional surface water and groundwater supplies are severely constrained, seawater desalination has emerged as a vital supplementary source of potable water.\n\nParagraph B\nReverse osmosis (RO) currently dominates the global desalination market, forcing saline water through semi-permeable membranes under high pressure to separate dissolved salts and impurities. Advances in membrane chemistry and energy recovery devices have substantially lowered electricity consumption per cubic meter of treated water compared with thermal distillation methods.\n\nParagraph C\nDespite technological progress, desalination poses notable environmental and economic challenges. High-salinity brine discharge returned to coastal waters can elevate local salinity and harm benthic marine organisms, while energy-intensive operation still generates greenhouse gas emissions unless powered by renewable energy sources.",
+        "questions": [
+          {
+            "id": "r_q14",
+            "type": "matching-headings",
+            "prompt": "14. Paragraph A",
+            "options": [
+              "i. Environmental impacts of brine and energy demand",
+              "ii. The dominance and efficiency gains of reverse osmosis",
+              "iii. Why desalination is increasingly used in water-stressed regions",
+              "iv. Historical navigation routes across coastal seas",
+              "v. Domestic plumbing standards in modern apartment blocks",
+              "vi. Agricultural irrigation subsidies in temperate zones"
+            ]
+          },
+          {
+            "id": "r_q15",
+            "type": "matching-headings",
+            "prompt": "15. Paragraph B",
+            "options": [
+              "i. Environmental impacts of brine and energy demand",
+              "ii. The dominance and efficiency gains of reverse osmosis",
+              "iii. Why desalination is increasingly used in water-stressed regions",
+              "iv. Historical navigation routes across coastal seas",
+              "v. Domestic plumbing standards in modern apartment blocks",
+              "vi. Agricultural irrigation subsidies in temperate zones"
+            ]
+          },
+          {
+            "id": "r_q16",
+            "type": "matching-headings",
+            "prompt": "16. Paragraph C",
+            "options": [
+              "i. Environmental impacts of brine and energy demand",
+              "ii. The dominance and efficiency gains of reverse osmosis",
+              "iii. Why desalination is increasingly used in water-stressed regions",
+              "iv. Historical navigation routes across coastal seas",
+              "v. Domestic plumbing standards in modern apartment blocks",
+              "vi. Agricultural irrigation subsidies in temperate zones"
+            ]
+          },
+          {
+            "id": "r_q17",
+            "type": "multiple-choice",
+            "prompt": "17. Which desalination method currently leads the global market?",
+            "options": [
+              "A) Solar evaporation ponds",
+              "B) Reverse osmosis",
+              "C) Multi-stage flash freezing",
+              "D) Sand filtration alone"
+            ]
+          },
+          {
+            "id": "r_q18",
+            "type": "multiple-choice",
+            "prompt": "18. What has helped reduce electricity use per cubic meter of treated water in reverse osmosis?",
+            "options": [
+              "A) Membrane chemistry and energy recovery devices",
+              "B) Pumping water from deeper inland rivers",
+              "C) Removing all pressure pumps from facilities",
+              "D) Diluting seawater with industrial wastewater"
+            ]
+          },
+          {
+            "id": "r_q19",
+            "type": "multiple-choice",
+            "prompt": "19. What marine life is specifically noted as potentially harmed by high-salinity brine discharge?",
+            "options": [
+              "A) Migratory seabirds",
+              "B) Benthic marine organisms",
+              "C) Deep-sea whales",
+              "D) Freshwater river trout"
+            ]
+          },
+          {
+            "id": "r_q20",
+            "type": "sentence-completion",
+            "prompt": "20. Freshwater shortages are driven in part by climate variability and the over-extraction of ____________."
+          },
+          {
+            "id": "r_q21",
+            "type": "sentence-completion",
+            "prompt": "21. In arid coastal areas, desalination provides an important supplementary supply of ____________ water."
+          },
+          {
+            "id": "r_q22",
+            "type": "sentence-completion",
+            "prompt": "22. Reverse osmosis pushes saline water under high pressure through ____________ membranes."
+          },
+          {
+            "id": "r_q23",
+            "type": "sentence-completion",
+            "prompt": "23. Reverse osmosis uses less electricity per cubic meter than ____________ distillation methods."
+          },
+          {
+            "id": "r_q24",
+            "type": "sentence-completion",
+            "prompt": "24. Discharging high-salinity ____________ into coastal waters can raise local salinity levels."
+          },
+          {
+            "id": "r_q25",
+            "type": "sentence-completion",
+            "prompt": "25. Running desalination plants can produce ____________ gas emissions if power is not clean."
+          },
+          {
+            "id": "r_q26",
+            "type": "sentence-completion",
+            "prompt": "26. Emissions can be reduced when operations are powered by ____________ energy sources."
+          }
+        ]
+      },
+      {
+        "passageNumber": 3,
+        "title": "Circadian Rhythms and Modern Work Schedules",
+        "content": "Paragraph A\nHuman physiology is governed by an endogenous circadian timing system synchronized primarily by environmental light-dark cycles. Master pacemaker neurons in the suprachiasmatic nucleus coordinate daily fluctuations in core body temperature, hormone secretion, alertness, and metabolic regulation.\n\nParagraph B\nModern round-the-clock economies, shift work, and late-evening exposure to short-wavelength screen light frequently disrupt this internal clock, producing a state known as circadian misalignment. Research links chronic misalignment to sleep debt, impaired concentration, metabolic inefficiency, and elevated long-term cardiovascular and mood risks.\n\nParagraph C\nOrganizations and chronobiologists are increasingly exploring schedule adjustments—such as rotating shifts forward rather than backward, limiting consecutive night shifts, and encouraging daytime light exposure—to support worker health and sustained cognitive performance without sacrificing operational reliability.",
+        "questions": [
+          {
+            "id": "r_q27",
+            "type": "multiple-choice",
+            "prompt": "27. What primarily synchronizes the human circadian timing system according to paragraph A?",
+            "options": [
+              "A) Weekly exercise routines",
+              "B) Environmental light-dark cycles",
+              "C) Caffeine intake schedules",
+              "D) Ambient room temperature alone"
+            ]
+          },
+          {
+            "id": "r_q28",
+            "type": "multiple-choice",
+            "prompt": "28. Where are the master pacemaker neurons located?",
+            "options": [
+              "A) The suprachiasmatic nucleus",
+              "B) The cerebral cortex",
+              "C) The inner ear canal",
+              "D) The peripheral nervous system"
+            ]
+          },
+          {
+            "id": "r_q29",
+            "type": "multiple-choice",
+            "prompt": "29. What term describes the disruption caused when modern schedules clash with the internal clock?",
+            "options": [
+              "A) Seasonal adaptation",
+              "B) Circadian misalignment",
+              "C) Metabolic equilibrium",
+              "D) Sleep inertia"
+            ]
+          },
+          {
+            "id": "r_q30",
+            "type": "multiple-choice",
+            "prompt": "30. Which factor is mentioned in paragraph B as contributing to circadian disruption?",
+            "options": [
+              "A) Late-evening exposure to short-wavelength screen light",
+              "B) Sleeping exclusively in windowless rooms during the day",
+              "C) Avoiding all forms of physical movement",
+              "D) Eating three identical meals daily"
+            ]
+          },
+          {
+            "id": "r_q31",
+            "type": "multiple-choice",
+            "prompt": "31. Which shift-scheduling practice is noted in paragraph C as supportive of worker health?",
+            "options": [
+              "A) Rotating shifts backward every day",
+              "B) Rotating shifts forward and limiting consecutive night shifts",
+              "C) Extending night shifts to sixteen hours",
+              "D) Eliminating daytime light exposure indoors"
+            ]
+          },
+          {
+            "id": "r_q32",
+            "type": "multiple-choice",
+            "prompt": "32. What goal do schedule adjustments aim to balance alongside worker well-being?",
+            "options": [
+              "A) Operational reliability",
+              "B) Higher ticket prices",
+              "C) Reduced workplace safety rules",
+              "D) Longer commuting distances"
+            ]
+          },
+          {
+            "id": "r_q33",
+            "type": "multiple-choice",
+            "prompt": "33. Which physiological process is NOT listed in paragraph A as coordinated daily?",
+            "options": [
+              "A) Core body temperature",
+              "B) Hormone secretion",
+              "C) Metabolic regulation",
+              "D) Bone density growth"
+            ]
+          },
+          {
+            "id": "r_q34",
+            "type": "yes-no-notgiven",
+            "prompt": "34. Circadian rhythms influence daily changes in alertness and hormone secretion.",
+            "options": [
+              "YES",
+              "NO",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "r_q35",
+            "type": "yes-no-notgiven",
+            "prompt": "35. Chronic circadian misalignment has been linked to sleep debt and mood risks.",
+            "options": [
+              "YES",
+              "NO",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "r_q36",
+            "type": "yes-no-notgiven",
+            "prompt": "36. All factories have banned night shifts following chronobiology research.",
+            "options": [
+              "YES",
+              "NO",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "r_q37",
+            "type": "yes-no-notgiven",
+            "prompt": "37. Daytime light exposure is among the measures explored to support workers.",
+            "options": [
+              "YES",
+              "NO",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "r_q38",
+            "type": "yes-no-notgiven",
+            "prompt": "38. Circadian misalignment improves long-term cardiovascular health.",
+            "options": [
+              "YES",
+              "NO",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "r_q39",
+            "type": "yes-no-notgiven",
+            "prompt": "39. Chronobiologists have participated in examining work schedule adjustments.",
+            "options": [
+              "YES",
+              "NO",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "r_q40",
+            "type": "yes-no-notgiven",
+            "prompt": "40. Blue-light blocking glasses are the only effective solution for shift workers.",
+            "options": [
+              "YES",
+              "NO",
+              "NOT GIVEN"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writingTask1": {
+    "enabled": true,
+    "durationMinutes": 20,
+    "minWords": 150,
+    "instructions": "You should spend about 20 minutes on this task. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "promptTitle": "Share of Electricity Generation by Source in City X (2025)",
+    "promptDesc": "The pie chart shows the percentage share of total electricity generation from five sources in City X in 2025.",
+    "chartType": "pie",
+    "labels": [
+      "Solar",
+      "Wind",
+      "Natural Gas",
+      "Hydroelectric",
+      "Other"
+    ],
+    "datasets": [
+      {
+        "label": "Electricity Share (%)",
+        "data": [
+          28,
+          22,
+          26,
+          16,
+          8
+        ],
+        "borderColor": "#1e293b",
+        "backgroundColor": [
+          "#3b82f6",
+          "#10b981",
+          "#f59e0b",
+          "#06b6d4",
+          "#8b5cf6"
+        ]
+      }
+    ]
+  },
+  "writingTask2": {
+    "enabled": true,
+    "durationMinutes": 40,
+    "minWords": 250,
+    "instructions": "You should spend about 40 minutes on this task. Write at least 250 words.",
+    "prompt": "Rapid urban growth often places heavy pressure on municipal resources, natural environments, and public services. To what extent should governments prioritize investing in sustainable urban infrastructure—such as green spaces, clean water systems, and efficient public transit—over expanding commercial real estate? Give reasons for your answer and include any relevant examples from your own knowledge or experience."
+  }
+}
